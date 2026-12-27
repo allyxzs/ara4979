@@ -1,0 +1,33 @@
+{
+ "n": 4979,
+ "name": "Everyday Objects Curator",
+ "function": "everyday objects curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#9bf6ff",
+ "layout": "blueprint",
+ "port": 49790,
+ "defaults": [
+  40.0,
+  10.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  30.0,
+  5.0,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (everyday objects)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M38 30 h44 l-5 58 a8 8 0 0 1-8 7 H51 a8 8 0 0 1-8-7 Z M44 52 h32\" fill=\"none\" stroke=\"#9bf6ff\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"72\" r=\"6\" fill=\"#9bf6ff\"/></svg>"
+}
