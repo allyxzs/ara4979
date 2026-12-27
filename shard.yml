@@ -1,0 +1,10 @@
+name: ara4979
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Everyday Objects Curator — everyday objects curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4979, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4979:
+    main: src/main.cr
